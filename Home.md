@@ -1,1 +1,1 @@
-Welcome to the 2018_GTAS wiki!
+https://drive.google.com/drive/folders/1kNAHkvRbE11iguvy_qsHMAnrEzhWAppf?usp=sharing
